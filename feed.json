@@ -1,4 +1,27 @@
 {
-  "updatedAt": "2026-11-28T22:57:57Z",
-  "items": []
+  "updatedAt": "2026-11-28T23:14:10Z",
+  "items": [
+    {
+      "id": "yt-attractions-magazine-kr6c3v7L5nI",
+      "title": "New Holiday Tree Light Design at Disney California Adventure - Disneyland Resort 2026",
+      "source": "Attractions Magazine",
+      "category": "EVENT",
+      "mediaType": "youtube_video",
+      "publishedAt": "2026-11-27",
+      "url": "https://www.youtube.com/watch?v=kr6c3v7L5nI",
+      "videoId": "kr6c3v7L5nI",
+      "summary": "Disney California Adventure's Buena Vista Street Christmas tree debuts a new lighting design for 2026."
+    },
+    {
+      "id": "yt-gelderdrone-dNqdy4PFADE",
+      "title": "Pride Lands – The Lion King Land at Disneyland Paris | Construction Update – November 2026",
+      "source": "Gelderdrone",
+      "category": "CONSTRUCTION",
+      "mediaType": "youtube_video",
+      "publishedAt": "2026-11-22",
+      "url": "https://www.youtube.com/watch?v=dNqdy4PFADE",
+      "videoId": "dNqdy4PFADE",
+      "summary": "Drone footage of Lion King Pride Lands construction progress at Disney Adventure World, Disneyland Paris."
+    }
+  ]
 }
