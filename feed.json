@@ -1,104 +1,137 @@
 {
-  "updatedAt": "2026-11-28T23:20:18Z",
+  "updatedAt": "2026-12-09T17:18:40Z",
   "items": [
     {
-      "id": "yt-attractions-magazine-kr6c3v7L5nI",
-      "title": "New Holiday Tree Light Design at Disney California Adventure - Disneyland Resort 2026",
-      "source": "Attractions Magazine",
+      "id": "yt-jpland21-NXWx-YG5B44",
+      "title": "The Technology Behind Disneyland's Space Mountain (and Why It Had to Be Rebuilt)",
+      "source": "JPland21",
+      "category": "HISTORY",
+      "mediaType": "youtube_video",
+      "publishedAt": "2026-12-09",
+      "url": "https://www.youtube.com/watch?v=NXWx-YG5B44",
+      "videoId": "NXWx-YG5B44",
+      "summary": "History of Space Mountain's ride system and why Disneyland had to rebuild it."
+    },
+    {
+      "id": "yt-universal-orlando-resort-zwtpExqBh4A",
+      "title": "Unwrapping Holiday Cheer at Universal Orlando with Al Roker! | Universal Today",
+      "source": "Universal Orlando Resort",
       "category": "EVENT",
       "mediaType": "youtube_video",
-      "publishedAt": "2026-11-27",
-      "url": "https://www.youtube.com/watch?v=kr6c3v7L5nI",
-      "videoId": "kr6c3v7L5nI",
-      "summary": "Disney California Adventure's Buena Vista Street Christmas tree debuts a new lighting design for 2026."
+      "publishedAt": "2026-12-09",
+      "url": "https://www.youtube.com/watch?v=zwtpExqBh4A",
+      "videoId": "zwtpExqBh4A",
+      "summary": "Official tour of Universal Orlando's 2026 holiday celebrations, shows and treats with Al Roker."
     },
     {
-      "id": "yt-the-imaginemover-pJsKTcrQuNU",
-      "title": "Autopia's New Track Could Be Disneyland's First Real Clue About the New Tomorrowland",
-      "source": "The ImagineMover",
-      "category": "ANALYSIS",
-      "mediaType": "youtube_video",
-      "publishedAt": "2026-11-27",
-      "url": "https://www.youtube.com/watch?v=pJsKTcrQuNU",
-      "videoId": "pJsKTcrQuNU",
-      "summary": "Autopia's court-ordered switch from gas to electric may hint at Disneyland's reimagined Tomorrowland."
-    },
-    {
-      "id": "yt-jpland21-JvNcU55Jrmc",
-      "title": "I Designed the Ride That Should Replace The Simpsons at Universal Studios Hollywood",
+      "id": "yt-jpland21-CJS0XhcSwZM",
+      "title": "I Designed Dark Universe for Universal Studios Hollywood",
       "source": "JPland21",
       "category": "ANALYSIS",
       "mediaType": "youtube_video",
-      "publishedAt": "2026-11-27",
-      "url": "https://www.youtube.com/watch?v=JvNcU55Jrmc",
-      "videoId": "JvNcU55Jrmc",
-      "summary": "A fan-designed concept for a ride to replace The Simpsons Ride at Universal Studios Hollywood."
+      "publishedAt": "2026-12-08",
+      "url": "https://www.youtube.com/watch?v=CJS0XhcSwZM",
+      "videoId": "CJS0XhcSwZM",
+      "summary": "Fan concept: a Dark Universe land/ride designed for Universal Studios Hollywood."
     },
     {
-      "id": "yt-theme-park-crazy-Lf6NhCNAZDs",
-      "title": "The Most Disturbing Children's Theme Park - Crinkley Bottom",
-      "source": "Theme Park Crazy",
-      "category": "HISTORY",
+      "id": "yt-wdw-news-today-w2PR3GA1AoM",
+      "title": "Why has Disney De-Themed Resort Hotels? - The WDW News Today Podcast: Episode 132",
+      "source": "WDW News Today",
+      "category": "ANALYSIS",
       "mediaType": "youtube_video",
-      "publishedAt": "2026-11-26",
-      "url": "https://www.youtube.com/watch?v=Lf6NhCNAZDs",
-      "videoId": "Lf6NhCNAZDs",
-      "summary": "History of Crinkley Bottom, the 1990s UK theme parks built around TV sensation Mr. Blobby."
+      "publishedAt": "2026-12-08",
+      "url": "https://www.youtube.com/watch?v=w2PR3GA1AoM",
+      "videoId": "w2PR3GA1AoM",
+      "summary": "Analysis/opinion on Disney trading resort-hotel theming for modernized, IP-driven rooms."
     },
     {
-      "id": "yt-wdw-news-today-x0OYkGvcAY8",
-      "title": "Disney Ruins Tower of Terror Theme, Screens Being Added to Kilimanjaro Safaris at Animal Kingdom",
+      "id": "yt-attractions-magazine-nI3PJ1MlqbU",
+      "title": "We Watched the Full Gingerbread Spaceship Earth Lightshow at EPCOT!",
+      "source": "Attractions Magazine",
+      "category": "EVENT",
+      "mediaType": "youtube_video",
+      "publishedAt": "2026-12-08",
+      "url": "https://www.youtube.com/watch?v=nI3PJ1MlqbU",
+      "videoId": "nI3PJ1MlqbU",
+      "summary": "Full show of the 8-ft gingerbread Spaceship Earth countdown at EPCOT Festival of the Holidays."
+    },
+    {
+      "id": "yt-attractions-magazine-aFhgpoCviJI",
+      "title": "Celestial Park Is a Cosmic Winter Wonderland at Epic Universe",
+      "source": "Attractions Magazine",
+      "category": "EVENT",
+      "mediaType": "youtube_video",
+      "publishedAt": "2026-12-07",
+      "url": "https://www.youtube.com/watch?v=aFhgpoCviJI",
+      "videoId": "aFhgpoCviJI",
+      "summary": "Holiday decor and festive Cosmos Fountain show in Celestial Park at Epic Universe."
+    },
+    {
+      "id": "yt-wdw-news-today-qQtyrCMdSoE",
+      "title": "2 Hours to Look at Lettuce, Grand Theft Auto: Radiator Springs",
       "source": "WDW News Today",
       "category": "NEWS",
       "mediaType": "youtube_video",
-      "publishedAt": "2026-11-25",
-      "url": "https://www.youtube.com/watch?v=x0OYkGvcAY8",
-      "videoId": "x0OYkGvcAY8",
-      "summary": "Kilimanjaro Safaris Twilight Tales will add screens; new Tower of Terror trash cans break the theme."
+      "publishedAt": "2026-12-07",
+      "url": "https://www.youtube.com/watch?v=qQtyrCMdSoE",
+      "videoId": "qQtyrCMdSoE",
+      "summary": "News recap: Living with the Land hits 110-min waits at EPCOT; Lightning McQueen car chase near Disneyland."
     },
     {
-      "id": "yt-theme-park-stop-mVL6L5oXkbY",
-      "title": "Universal Epic Universe Update: Indoor Coaster Construction, Official Announcement, & Ride Rumors",
-      "source": "Theme Park Stop",
-      "category": "CONSTRUCTION",
+      "id": "yt-attractions-magazine-3T4sO1o2kk8",
+      "title": "Holiday In The Park Christmas Lights at Six Flags Magic Mountain 2026",
+      "source": "Attractions Magazine",
+      "category": "EVENT",
       "mediaType": "youtube_video",
-      "publishedAt": "2026-11-25",
-      "url": "https://www.youtube.com/watch?v=mVL6L5oXkbY",
-      "videoId": "mVL6L5oXkbY",
-      "summary": "Two tower cranes arrive as construction ramps up on Epic Universe's newly announced indoor coaster."
+      "publishedAt": "2026-12-07",
+      "url": "https://www.youtube.com/watch?v=3T4sO1o2kk8",
+      "videoId": "3T4sO1o2kk8",
+      "summary": "Look at the 2026 Holiday in the Park lights at Six Flags Magic Mountain."
     },
     {
-      "id": "yt-amusementinsider-CPI6qhihXYw",
-      "title": "BON Luxury Theme Park Reveals \"Delia's Adventure\" Mack Rides' Storytelling Coaster, Press Conference",
-      "source": "AmusementInsider",
+      "id": "yt-jpland21-LeRuacanAuo",
+      "title": "Inside Disneyland's Matterhorn: The Coaster Nobody Knew How to Build",
+      "source": "JPland21",
+      "category": "HISTORY",
+      "mediaType": "youtube_video",
+      "publishedAt": "2026-12-07",
+      "url": "https://www.youtube.com/watch?v=LeRuacanAuo",
+      "videoId": "LeRuacanAuo",
+      "summary": "How the 1959 Matterhorn was built and how Arrow's tubular steel track made it possible."
+    },
+    {
+      "id": "yt-jpland21-seJM2bo_NJw",
+      "title": "Universal Studios’ Earthquake Ride Is Smarter Than It Looks",
+      "source": "JPland21",
+      "category": "HISTORY",
+      "mediaType": "youtube_video",
+      "publishedAt": "2026-12-06",
+      "url": "https://www.youtube.com/watch?v=seJM2bo_NJw",
+      "videoId": "seJM2bo_NJw",
+      "summary": "Breakdown of the engineering and history behind Universal's Earthquake attraction."
+    },
+    {
+      "id": "yt-coaster-studios-vCp-Qxz3RJs",
+      "title": "The World's Tallest Wing Coaster Might Also be the Best: Falcon",
+      "source": "Coaster Studios",
+      "category": "ANALYSIS",
+      "mediaType": "youtube_video",
+      "publishedAt": "2026-12-06",
+      "url": "https://www.youtube.com/watch?v=vCp-Qxz3RJs",
+      "videoId": "vCp-Qxz3RJs",
+      "summary": "Review/analysis of Falcon, B&M's tallest wing coaster, at Wuxi Sunac Land, China."
+    },
+    {
+      "id": "yt-attractions-magazine-YXzlVhK-n6A",
+      "title": "Universal Horror Make-Up Show featuring Blumhouse Returns! Show Highlights!",
+      "source": "Attractions Magazine",
       "category": "NEWS",
       "mediaType": "youtube_video",
-      "publishedAt": "2026-11-24",
-      "url": "https://www.youtube.com/watch?v=CPI6qhihXYw",
-      "videoId": "CPI6qhihXYw",
-      "summary": "Mack Rides' powered story coaster Delia's Adventure revealed for BON Luxury Theme Park in Mexico."
-    },
-    {
-      "id": "yt-digitaldan-L29QQt9osKI",
-      "title": "New: UK's First Water Coaster Is Testing",
-      "source": "DigitalDan",
-      "category": "CONSTRUCTION",
-      "mediaType": "youtube_video",
-      "publishedAt": "2026-11-24",
-      "url": "https://www.youtube.com/watch?v=L29QQt9osKI",
-      "videoId": "L29QQt9osKI",
-      "summary": "Paultons Park's water coaster, opening 2027, starts testing; plus a roundup of IAAPA coaster news."
-    },
-    {
-      "id": "yt-gelderdrone-dNqdy4PFADE",
-      "title": "Pride Lands – The Lion King Land at Disneyland Paris | Construction Update – November 2026",
-      "source": "Gelderdrone",
-      "category": "CONSTRUCTION",
-      "mediaType": "youtube_video",
-      "publishedAt": "2026-11-22",
-      "url": "https://www.youtube.com/watch?v=dNqdy4PFADE",
-      "videoId": "dNqdy4PFADE",
-      "summary": "Drone footage of Lion King Pride Lands construction progress at Disney Adventure World, Disneyland Paris."
+      "publishedAt": "2026-12-06",
+      "url": "https://www.youtube.com/watch?v=YXzlVhK-n6A",
+      "videoId": "YXzlVhK-n6A",
+      "summary": "Media preview of the reimagined Horror Make-Up Show with Blumhouse; returns Dec 11 at USF."
     }
   ]
 }
