@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T17:18:40Z",
+  "updatedAt": "2026-12-10T16:07:39Z",
   "items": [
     {
       "id": "yt-jpland21-NXWx-YG5B44",
@@ -22,6 +22,17 @@
       "url": "https://www.youtube.com/watch?v=zwtpExqBh4A",
       "videoId": "zwtpExqBh4A",
       "summary": "Official tour of Universal Orlando's 2026 holiday celebrations, shows and treats with Al Roker."
+    },
+    {
+      "id": "yt-wdw-news-today-sTqMnCMxcI4",
+      "title": "Disney Line Holding & Skipping Crackdown Expands, Union Fight Heats Up",
+      "source": "WDW News Today",
+      "category": "NEWS",
+      "mediaType": "youtube_video",
+      "publishedAt": "2026-12-09",
+      "url": "https://www.youtube.com/watch?v=sTqMnCMxcI4",
+      "videoId": "sTqMnCMxcI4",
+      "summary": "Disney expands line-holding/skipping crackdown; union dispute escalates; 2027 runDisney dates set."
     },
     {
       "id": "yt-jpland21-CJS0XhcSwZM",
