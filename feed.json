@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-10T16:07:39Z",
+  "updatedAt": "2026-12-11T03:48:28Z",
   "items": [
+    {
+      "id": "yt-digitaldan-28K6RxPWw40",
+      "title": "What a Crazy Week in Theme Parks",
+      "source": "DigitalDan",
+      "category": "NEWS",
+      "mediaType": "youtube_video",
+      "publishedAt": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=28K6RxPWw40",
+      "videoId": "28K6RxPWw40",
+      "summary": "Weekly roundup: Alton Towers upgrades, Legoland Windsor coaster plans, Bakunawa testing, a coaster delay."
+    },
+    {
+      "id": "yt-disney-parks-43GRRGh6WbU",
+      "title": "Meet Bakari: A Silverback Gorilla's Journey at Disney's Animal Kingdom",
+      "source": "Disney Parks",
+      "category": "NEWS",
+      "mediaType": "youtube_video",
+      "publishedAt": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=43GRRGh6WbU",
+      "videoId": "43GRRGh6WbU",
+      "summary": "Behind the scenes as 21-year-old gorilla Bakari arrives at Animal Kingdom's Gorilla Falls Exploration Trail."
+    },
+    {
+      "id": "yt-coaster-studios-oF4Iv5NvmAI",
+      "title": "This Pirate Theme Park Needs Better Rides",
+      "source": "Coaster Studios",
+      "category": "ANALYSIS",
+      "mediaType": "youtube_video",
+      "publishedAt": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=oF4Iv5NvmAI",
+      "videoId": "oF4Iv5NvmAI",
+      "summary": "Critical review of Isla Magica in Seville, Spain; first of a six-park Spain series."
+    },
     {
       "id": "yt-jpland21-NXWx-YG5B44",
       "title": "The Technology Behind Disneyland's Space Mountain (and Why It Had to Be Rebuilt)",
