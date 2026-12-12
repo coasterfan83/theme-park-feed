@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-11T03:48:28Z",
+  "updatedAt": "2026-12-12T03:48:29Z",
   "items": [
+    {
+      "id": "yt-wdw-news-today-z-KmIzsIaXM",
+      "title": "MagicBands May Be Phased Out, EPCOT Queue Brawl at Guardians of the Galaxy",
+      "source": "WDW News Today",
+      "category": "NEWS",
+      "mediaType": "youtube_video",
+      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/watch?v=z-KmIzsIaXM",
+      "videoId": "z-KmIzsIaXM",
+      "summary": "News recap: Cosmic Rewind line-cutting fight, Fab 50 statues removed, Everest permit, Disneyland photo entry."
+    },
+    {
+      "id": "yt-theme-park-stop-YQZN8sggiqo",
+      "title": "Hollywood Drift Testing, Mythos Demolition, & New Ride Construction - Universal Orlando",
+      "source": "Theme Park Stop",
+      "category": "CONSTRUCTION",
+      "mediaType": "youtube_video",
+      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/watch?v=YQZN8sggiqo",
+      "videoId": "YQZN8sggiqo",
+      "summary": "Hollywood Drift nears full train testing; Lost Continent demolition; Epic Universe and CityWalk builds."
+    },
+    {
+      "id": "yt-jpland21-pZ5Dqe35B6Q",
+      "title": "Inside Rise of the Resistance: Disney's Most Advanced Ride and Why It Breaks Down So Often",
+      "source": "JPland21",
+      "category": "HISTORY",
+      "mediaType": "youtube_video",
+      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/watch?v=pZ5Dqe35B6Q",
+      "videoId": "pZ5Dqe35B6Q",
+      "summary": "How Rise of the Resistance's ride systems work, its origins, and why it breaks down so often."
+    },
     {
       "id": "yt-digitaldan-28K6RxPWw40",
       "title": "What a Crazy Week in Theme Parks",
