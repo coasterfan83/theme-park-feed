@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-12T03:48:29Z",
+  "updatedAt": "2026-12-13T03:48:21Z",
   "items": [
+    {
+      "id": "yt-jpland21-MM5oCJZNs9E",
+      "title": "What Really Happened to Disneyland's Tower of Terror and How it Worked",
+      "source": "JPland21",
+      "category": "HISTORY",
+      "mediaType": "youtube_video",
+      "publishedAt": "2026-12-12",
+      "url": "https://www.youtube.com/watch?v=MM5oCJZNs9E",
+      "videoId": "MM5oCJZNs9E",
+      "summary": "History of DCA's Tower of Terror drop system and its conversion to Guardians of the Galaxy."
+    },
+    {
+      "id": "yt-attractions-magazine-iWOMhEQIlqo",
+      "title": "Full (W)rap Masters Show | LEGO Santa’s Elves Battle It Out at LEGOLAND Florida",
+      "source": "Attractions Magazine",
+      "category": "EVENT",
+      "mediaType": "youtube_video",
+      "publishedAt": "2026-12-12",
+      "url": "https://www.youtube.com/watch?v=iWOMhEQIlqo",
+      "videoId": "iWOMhEQIlqo",
+      "summary": "New festive elf rap-battle show at LEGOLAND Florida's Christmas Bricktacular, through Jan 3, 2027."
+    },
+    {
+      "id": "yt-attractions-magazine-g7LnIz4JlL4",
+      "title": "Quick Look: Doomstadt Parlor Takes Over Skyline Bar at Disneyland Paris",
+      "source": "Attractions Magazine",
+      "category": "EVENT",
+      "mediaType": "youtube_video",
+      "publishedAt": "2026-12-12",
+      "url": "https://www.youtube.com/watch?v=g7LnIz4JlL4",
+      "videoId": "g7LnIz4JlL4",
+      "summary": "Disney Hotel New York's Skyline Bar becomes Doctor Doom-themed Doomstadt Parlor, Dec 11 to Mar 10."
+    },
     {
       "id": "yt-wdw-news-today-z-KmIzsIaXM",
       "title": "MagicBands May Be Phased Out, EPCOT Queue Brawl at Guardians of the Galaxy",
