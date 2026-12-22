@@ -360,7 +360,8 @@ ol.steps{margin:0;padding-left:1.3em;display:grid;gap:6px}
   <p>This lets everyone vote from their own device. Follow the setup guide first, then paste the web app address Google gives you.</p>
   <label>Web app address<input type="url" id="curl" placeholder="https://script.google.com/macros/s/…/exec" required></label>
   <p class="err" id="cerr" hidden></p>
-  <div class="row"><button class="btn go">Connect</button><button type="button" class="btn lite" id="ccancel">Cancel</button></div>
+  <p id="ctest" hidden><a id="ctesta" target="_blank" rel="noopener" style="color:inherit;font-weight:700">Test this address in a new tab</a>. It should say "The ballot box is running."</p>
+  <div class="row"><button class="btn go" id="cgo">Connect</button><button type="button" class="btn lite" id="ccancel">Cancel</button></div>
 </form></dialog>
 
 <script>/* qrcode-generator, MIT, Kazuhiko Arase */
@@ -2954,9 +2955,22 @@ $('ef').onsubmit = async e => { e.preventDefault(); const items = erows(), bad =
 
 /* ---------- connect ---------- */
 $('ccancel').onclick = () => $('conn').close();
-$('cf').onsubmit = async e => { e.preventDefault(); const id = okId(($('curl').value.match(/^https:\/\/script\.google\.com\/(?:a\/[^/]+\/)?macros\/s\/([\w-]+)\/exec/) || [])[1]), bad = t => { $('cerr').textContent = t; $('cerr').hidden = false; };
-  if (!id) return bad('That should start with https://script.google.com/macros/s/ and end with /exec.');
-  const old = box; box = id; const r = await ask({ action: 'status' }); if (!r.ok) { box = old; return bad('No answer from that address. Check that "Who has access" is set to Anyone. If you opened this page inside Claude, put index.html on your own site first.'); }
+// Finds out why the ballot box didn't answer, so the message can name the real cause.
+async function whyNot(id) {
+  const u = `https://script.google.com/macros/s/${id}/exec`, at = () => ({ credentials: 'omit', signal: AbortSignal.timeout(20000) });
+  try { const t = await (await fetch(u, at())).text();
+    return t.startsWith('The ballot box is running') ? 'The ballot box is running, but it would not accept a message (code B). Click Connect once more. If it repeats, tell Claude "code B".'
+      : 'A different script answered at that address (code C). In Apps Script, check that all of Code.gs is pasted in and saved. Then choose Deploy > Manage deployments > Edit (pencil) > Version: New version > Deploy.'; } catch {}
+  try { await fetch(u, { ...at(), mode: 'no-cors' }); } catch { return "This browser couldn't reach Google at all (code A). An ad blocker, a privacy extension or the network is stopping it, or this page is open inside Claude. Try the web address in a private window or another browser."; }
+  return 'Google answered with a web page instead of the ballot box (code D). Use the test link below to see what it says.';
+}
+$('cf').onsubmit = async e => { e.preventDefault();
+  const id = okId(($('curl').value.trim().match(/^https:\/\/script\.google\.com\/(?:a\/(?:macros\/)?[^/]+\/)?(?:macros\/)?s\/([\w-]+)\/exec/) || [])[1]), go = $('cgo'), bad = t => { $('cerr').textContent = t; $('cerr').hidden = false; go.disabled = false; go.textContent = 'Connect'; };
+  $('cerr').hidden = $('ctest').hidden = true;
+  if (!id) return bad(/\/dev\b/.test($('curl').value) ? 'That is the test address, which only works for you. Use the Web app URL that ends in /exec.' : 'That should start with https://script.google.com/macros/s/ and end with /exec.');
+  go.disabled = true; go.textContent = 'Connecting…';
+  const old = box; box = id; const r = await ask({ action: 'status' });
+  if (!r.ok) { box = old; const why = r.code === 'net' ? await whyNot(id) : 'The ballot box reported a problem: ' + r.error; $('ctest').hidden = false; $('ctesta').href = `https://script.google.com/macros/s/${id}/exec`; return bad(why); }
   store.set('jic.box', id); location.href = location.href.split(/[?#]/)[0] + '?c=' + id + '#host'; };
 
 /* ================= shared loop ================= */
